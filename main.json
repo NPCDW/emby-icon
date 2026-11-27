@@ -1,0 +1,10 @@
+{
+    "name": "Emby图标库",
+    "description": "自用，只补充其他几个库没有的",
+    "icons": [
+        {
+            "name": "Emby",
+            "url": "https://raw.githubusercontent.com/npcdw/emby-icon/main/icons/hehuanpianku.jpg"
+        }
+    ]
+}
